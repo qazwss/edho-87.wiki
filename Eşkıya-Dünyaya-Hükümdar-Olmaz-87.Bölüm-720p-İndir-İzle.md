@@ -1,0 +1,1 @@
+EDHO dizisi ATV kanalında yayınlanan çok beğenilen bir dizidir. Bu yapım 09.01.2018 tarihinde yeni bölümü olan 87.bölüm ü yayınlandı. İndir Ninja aracılığıyla sitemizden sansürsüz ve tek link olarak indirebilirsiniz. [Eşkıya Dünyaya Hükümdar Olmaz 87.Bölüm İndir](http://indir.ninja/diziler/yerli-diziler/eskiya-dunyaya-hukumdar-olmaz-87-bolum-09-01-2018-720p-hd-indir/)
